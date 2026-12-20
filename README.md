@@ -15,7 +15,7 @@
 </h2>
    
 - Name: `Taira Makino`
-- Age: `19`
+- Age: `20`
 - Gender: null
 - Location: `Earth`
 - Skilled with `NodeJS, Python, Linux system administration and more.`
@@ -59,7 +59,7 @@ console.log(name)
    
   </br> 
 </p>
-<h1 align="center"> ✧𝐓𝐀𝐈𝐑𝐀 𝐓𝐄𝐂𝐇²⁰²⁵✧
+<h1 align="center"> ✧𝐓𝐀𝐈𝐑𝐀 𝐓𝐄𝐂𝐇✧
 </h1>
 
 ---
